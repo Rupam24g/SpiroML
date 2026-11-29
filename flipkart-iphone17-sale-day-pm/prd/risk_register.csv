@@ -1,9 +1,0 @@
-risk_id,risk,impact,mitigation,owner
-R1,Inventory oversell,High,Atomic stock holds and invariant checks,Inventory Engineering
-R2,Payment callback delayed,High,Pending state plus server-side reconciliation,Payments Engineering
-R3,Duplicate order on retry,High,Idempotency keys and unique order constraint,Order Engineering
-R4,Bot traffic or queue abuse,High,Rate limits risk scoring and account/session controls,Trust and Safety
-R5,Stale delivery promise,Medium,Live pincode serviceability and fulfilment SLA feed,Operations
-R6,Offer price mismatch,High,Server-calculated payable amount and offer lock rules,Commercial Product
-R7,App crash under load,High,Load testing graceful degradation and staged admission,Mobile Engineering
-R8,Customer confusion during payment pending,Medium,Clear copy status polling and support reference,Product and CX
