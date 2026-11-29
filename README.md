@@ -19,3 +19,9 @@ This is an analytical research prototype, not a medical device or diagnostic sys
 
 ## Related portfolio project
 The `retail_bi/` directory contains SQLite reporting views, Power BI measures and project documentation for a separate public-dataset retail analytics project. No published PBIX/Tableau workbook or hosted retail dashboard is included yet.
+
+
+## Additional portfolio projects
+
+- [Prime Video Content Analytics — Power BI](prime-video-powerbi/README.md): synthetic catalogue dataset, DAX measures and dashboard blueprint.
+- [iPhone 17 Big Billion Days — Product Management Case Study](flipkart-iphone17-sale-day-pm/README.md): PRD, customer journey, metrics, experiment plan, sale-day runbook, event taxonomy and SQL.
