@@ -1,0 +1,13 @@
+event_name,trigger,required_properties,why_it_matters
+product_view,Product detail viewed,sku_id;user_id_hash;timestamp;app_version,Top-of-funnel demand
+queue_entered,Customer enters waiting room,queue_token_id;sku_id;timestamp,Queue demand and entry rate
+queue_admitted,Server admits token,queue_token_id;wait_seconds;admission_bucket,Queue latency and fairness
+reservation_created,Inventory hold committed,reservation_id;sku_id;quantity;ttl_seconds,Hold creation rate
+reservation_expired,Hold TTL expires,reservation_id;sku_id;release_reason,Stock recovery
+checkout_started,Checkout screen opened,reservation_id;payable_amount;offer_ids,Checkout conversion
+payment_initiated,Payment request sent,payment_attempt_id;idempotency_key;method,Payment funnel
+payment_succeeded,Gateway success verified,payment_attempt_id;gateway_reference;latency_ms,Payment success
+payment_failed,Payment failure finalised,payment_attempt_id;failure_code;retryable,Failure analysis
+order_confirmed,Order committed server-side,order_id;reservation_id;payment_attempt_id,North-star outcome
+order_cancelled,Order cancelled,order_id;reason;refund_state,Cancellation and refund monitoring
+support_contacted,Customer contacts support,order_id_or_reservation_id;contact_reason,Customer friction
